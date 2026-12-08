@@ -308,23 +308,6 @@
   },
   {
    "core_min": "",
-   "depot": "bobitools-plugin-switch_ports",
-   "description": "Bobi.Tools — Pilotage de switch : parc multi-marques (Cisco NX-OS et Catalyst, Netgear M4xxx, MikroTik RouterOS v7 et SwOS, SNMP), ports / VLAN / trunks, optiques SFP-DOM, PoE, PTP, gabarits de mise en service, supervision, et grille VLAN pilotable en SW-P-08 et Ember+",
-   "dev": false,
-   "genre": "plugin",
-   "indisponible": "",
-   "installable": true,
-   "label": "Pilotage de switch",
-   "ref": "v0.105.0",
-   "requires": [],
-   "runtime": "docker",
-   "tag": "v0.105.0",
-   "type": "switch_ports",
-   "url": "https://github.com/bob-integration/bobitools-plugin-switch_ports",
-   "version_dispo": "0.105.0"
-  },
-  {
-   "core_min": "",
    "depot": "bobitools-plugin-net_tests",
    "description": "Bobi.Tools — Tests réseau : diagnostic depuis le serveur (ping, traceroute, TCP, TLS, HTTP, DNS, multicast, balayage) et surveillance planifiée",
    "dev": false,
@@ -339,9 +322,26 @@
    "type": "net_tests",
    "url": "https://github.com/bob-integration/bobitools-plugin-net_tests",
    "version_dispo": "0.2.1"
+  },
+  {
+   "core_min": "",
+   "depot": "bobitools-plugin-switch_ports",
+   "description": "Bobi.Tools — Pilotage de switch : parc multi-marques (Cisco NX-OS et Catalyst, Netgear M4xxx, MikroTik RouterOS v7 et SwOS, SNMP), ports / VLAN / trunks, optiques SFP-DOM, PoE, PTP, gabarits de mise en service, supervision, et grille VLAN pilotable en SW-P-08 et Ember+",
+   "dev": false,
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Pilotage de switch",
+   "ref": "v0.105.1",
+   "requires": [],
+   "runtime": "docker",
+   "tag": "v0.105.1",
+   "type": "switch_ports",
+   "url": "https://github.com/bob-integration/bobitools-plugin-switch_ports",
+   "version_dispo": "0.105.1"
   }
  ],
- "generated_at": "2026-12-08T15:11:54Z",
+ "generated_at": "2026-12-08T15:22:17Z",
  "org": "bob-integration",
  "schema": 1
 }
