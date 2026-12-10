@@ -298,13 +298,13 @@
    "indisponible": "",
    "installable": true,
    "label": "Clips HyperDeck",
-   "ref": "v0.9.14",
+   "ref": "v0.9.15",
    "requires": [],
    "runtime": "docker",
-   "tag": "v0.9.14",
+   "tag": "v0.9.15",
    "type": "hyperdeck_clips",
    "url": "https://github.com/bob-integration/bobitools-plugin-hyperdeck_clips",
-   "version_dispo": "0.9.14"
+   "version_dispo": "0.9.15"
   },
   {
    "core_min": "",
@@ -341,7 +341,7 @@
    "version_dispo": "0.2.1"
   }
  ],
- "generated_at": "2026-12-08T15:27:13Z",
+ "generated_at": "2026-12-10T14:08:23Z",
  "org": "bob-integration",
  "schema": 1
 }
