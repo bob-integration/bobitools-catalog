@@ -339,9 +339,26 @@
    "type": "net_tests",
    "url": "https://github.com/bob-integration/bobitools-plugin-net_tests",
    "version_dispo": "0.2.1"
+  },
+  {
+   "core_min": "1.1.0",
+   "depot": "bobitools-plugin-hello_world",
+   "description": "Bobi.Tools — plugin d'exemple pour les développeurs (Hello World : page, backend, stockage, réglages, droits, Docker)",
+   "dev": false,
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Hello World",
+   "ref": "v1.0.0",
+   "requires": [],
+   "runtime": "inprocess",
+   "tag": "v1.0.0",
+   "type": "hello_world",
+   "url": "https://github.com/bob-integration/bobitools-plugin-hello_world",
+   "version_dispo": "1.0.0"
   }
  ],
- "generated_at": "2026-12-14T15:03:52Z",
+ "generated_at": "2026-12-15T18:53:01Z",
  "org": "bob-integration",
  "schema": 1
 }
