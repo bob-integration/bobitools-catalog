@@ -126,13 +126,13 @@
    "indisponible": "",
    "installable": true,
    "label": "Caméras",
-   "ref": "v0.32.0",
+   "ref": "v0.32.1",
    "requires": [],
    "runtime": "docker",
-   "tag": "v0.32.0",
+   "tag": "v0.32.1",
    "type": "ptz",
    "url": "https://github.com/bob-integration/bobitools-plugin-ptz",
-   "version_dispo": "0.32.0"
+   "version_dispo": "0.32.1"
   },
   {
    "core_min": "",
@@ -358,7 +358,7 @@
    "version_dispo": "1.0.0"
   }
  ],
- "generated_at": "2026-12-15T18:53:01Z",
+ "generated_at": "2026-12-15T19:55:26Z",
  "org": "bob-integration",
  "schema": 1
 }
